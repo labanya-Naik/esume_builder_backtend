@@ -1,0 +1,189 @@
+{
+  "meta": {
+    "createdAt": "2026-03-19T16:57:18.594Z",
+    "sequence": 1003
+  },
+  "features": {
+    "download": true,
+    "print": true,
+    "email": true,
+    "whatsapp": true,
+    "passwordProtection": true
+  },
+  "resumes": [
+    {
+      "id": "resume-1773940409504",
+      "resumeNumber": "RES-2026-1003",
+      "data": {
+        "personal": {
+          "fullName": "Labanya Naik",
+          "headline": "frontend",
+          "email": "lnaik716@gmail.com",
+          "phone": "7205254214",
+          "location": "Bhubaneswar ",
+          "dob": "2026-03-19",
+          "profilePicture": ""
+        },
+        "summary": "dfdkfdkfd",
+        "skills": [
+          ""
+        ],
+        "experience": [
+          {
+            "company": "",
+            "role": "",
+            "startDate": "",
+            "endDate": "",
+            "highlights": [
+              ""
+            ]
+          }
+        ],
+        "education": [
+          {
+            "institution": "",
+            "degree": "",
+            "startDate": "",
+            "endDate": "",
+            "details": ""
+          }
+        ],
+        "projects": [
+          {
+            "name": "",
+            "link": "",
+            "description": ""
+          }
+        ],
+        "certifications": [
+          ""
+        ]
+      },
+      "analytics": {
+        "words": 7,
+        "characters": 74,
+        "lettersIncludingSpaces": 74,
+        "paragraphs": 6,
+        "estimatedReadingTime": 1,
+        "recommendedMin": 300,
+        "recommendedMax": 700,
+        "tooLong": false,
+        "duplicateSkills": [],
+        "capitalizationSuggestion": "Frontend"
+      },
+      "downloads": 0,
+      "createdAt": "2026-03-19T17:13:29.504Z",
+      "updatedAt": "2026-03-19T17:13:32.147Z",
+      "pdf": {
+        "token": "token-1773940412083",
+        "fileName": "RES-2026-1003.pdf",
+        "password": "2026-03-19",
+        "generatedAt": "2026-03-19T17:13:32.083Z",
+        "expiresAt": "2026-03-20T17:13:32.083Z",
+        "filePath": "C:\\Users\\lnaik\\OneDrive\\Desktop\\resume-builder\\server\\storage\\generated\\RES-2026-1003.pdf"
+      }
+    }
+  ],
+  "shareHistory": [],
+  "activityLogs": [
+    {
+      "id": "LOG-1773940412150",
+      "resumeId": "resume-1773940409504",
+      "action": "PDF generated",
+      "details": {
+        "password": "2026-03-19"
+      },
+      "timestamp": "2026-03-19T17:13:32.150Z"
+    },
+    {
+      "id": "LOG-1773940412149",
+      "resumeId": "resume-1773940409504",
+      "action": "Resume updated",
+      "details": {
+        "resumeNumber": "RES-2026-1003"
+      },
+      "timestamp": "2026-03-19T17:13:32.149Z"
+    },
+    {
+      "id": "LOG-1773940409506",
+      "resumeId": "resume-1773940409504",
+      "action": "Resume created",
+      "details": {
+        "resumeNumber": "RES-2026-1003"
+      },
+      "timestamp": "2026-03-19T17:13:29.506Z"
+    },
+    {
+      "id": "LOG-1773940126445",
+      "resumeId": "resume-1773939488123",
+      "action": "Resume deleted",
+      "details": {
+        "resumeNumber": "RES-2026-1001"
+      },
+      "timestamp": "2026-03-19T17:08:46.445Z"
+    },
+    {
+      "id": "LOG-1773940124561",
+      "resumeId": "resume-1773939618037",
+      "action": "Resume deleted",
+      "details": {
+        "resumeNumber": "RES-2026-1002"
+      },
+      "timestamp": "2026-03-19T17:08:44.561Z"
+    },
+    {
+      "id": "LOG-1773939632267",
+      "resumeId": "resume-1773939618037",
+      "action": "PDF generated",
+      "details": {
+        "password": "2026-03-19"
+      },
+      "timestamp": "2026-03-19T17:00:32.267Z"
+    },
+    {
+      "id": "LOG-1773939632265",
+      "resumeId": "resume-1773939618037",
+      "action": "Resume updated",
+      "details": {
+        "resumeNumber": "RES-2026-1002"
+      },
+      "timestamp": "2026-03-19T17:00:32.265Z"
+    },
+    {
+      "id": "LOG-1773939618040",
+      "resumeId": "resume-1773939618037",
+      "action": "Resume created",
+      "details": {
+        "resumeNumber": "RES-2026-1002"
+      },
+      "timestamp": "2026-03-19T17:00:18.040Z"
+    },
+    {
+      "id": "LOG-1773939488333",
+      "resumeId": "resume-1773939488123",
+      "action": "PDF generated",
+      "details": {
+        "password": "1998-07-11"
+      },
+      "timestamp": "2026-03-19T16:58:08.333Z"
+    },
+    {
+      "id": "LOG-1773939488330",
+      "resumeId": "resume-1773939488123",
+      "action": "Resume updated",
+      "details": {
+        "resumeNumber": "RES-2026-1001"
+      },
+      "timestamp": "2026-03-19T16:58:08.330Z"
+    },
+    {
+      "id": "LOG-1773939488127",
+      "resumeId": "resume-1773939488123",
+      "action": "Resume created",
+      "details": {
+        "resumeNumber": "RES-2026-1001"
+      },
+      "timestamp": "2026-03-19T16:58:08.127Z"
+    }
+  ]
+}
